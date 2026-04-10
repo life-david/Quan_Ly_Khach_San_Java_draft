@@ -2,6 +2,7 @@ package toi.model;
 
 public class User {
     private int id;
+    private int customerId = -1;
     private String username;
     private String password;
     private String type;      // "customer" or "admin"
@@ -18,6 +19,9 @@ public class User {
         this.email = email;
         this.phone = phone;
     }
+
+    public int getCustomerId() { return customerId; }
+    public void setCustomerId(int customerId) { this.customerId = customerId; }
 
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
